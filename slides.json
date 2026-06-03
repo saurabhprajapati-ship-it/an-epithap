@@ -1,0 +1,594 @@
+[
+  {
+    "id": 1,
+    "title": "Chapter Cover - An Epitaph",
+    "isCover": true,
+    "author": "Walter de la Mare",
+    "authorSubtitle": "1873 – 1956 | Children's Poet of England",
+    "description": "Walter de la Mare was born in Charlton, Kent, England. He lost his father when he was only four and had to relocate to London. He is celebrated for his interest in the supernatural, dreams, and the world of children. He was honoured with the Order of Merit by Queen Elizabeth II in 1953. His reputation rests on his ability to evoke the unseen and his melancholic lyrics on mortality.",
+    "introText": "This quiz is a premium, smart-board-optimized practice testing platform for the poem 'An Epitaph'. It covers the poet's biography, word meanings, line completions, structural analysis, and past board questions (PYQs) from the Bihar Board (BSEB) exams.",
+    "mcqs": []
+  },
+  {
+    "id": 2,
+    "title": "Poet Biography & Historical Context",
+    "mcqs": [
+      {
+        "q": "Who composed the poem \"An Epitaph\"?",
+        "options": [
+          "Rupert Brooke",
+          "Walter de la Mare",
+          "D.H. Lawrence",
+          "W.H. Auden"
+        ],
+        "ans": 1,
+        "explanation": "The poem 'An Epitaph' was composed by the British poet Walter de la Mare.\n\nहिंदी: \"An Epitaph\" कविता की रचना ब्रिटिश कवि वाल्टर डी ला मारे द्वारा की गई थी।"
+      },
+      {
+        "q": "Walter de la Mare was born in Charlton, Kent, which is in which country?",
+        "options": [
+          "Ireland",
+          "England",
+          "Scotland",
+          "America"
+        ],
+        "ans": 1,
+        "explanation": "He was born in Charlton, Kent, England.\n\nहिंदी: उनका जन्म चार्लटन, केंट, इंग्लैंड में हुआ था।"
+      },
+      {
+        "q": "Walter de la Mare passed away in the year:",
+        "options": [
+          "1954",
+          "1955",
+          "1956",
+          "1957"
+        ],
+        "ans": 2,
+        "explanation": "Walter de la Mare died on June 22, 1956, in Twickenham, England.\n\nहिंदी: वाल्टर डी ला मारे का निधन 22 जून, 1956 को ट्विकेनहैम, इंग्लैंड में हुआ था।"
+      },
+      {
+        "q": "Walter de la Mare was born in Charlton in which county of England?",
+        "options": [
+          "Warwickshire",
+          "Kent",
+          "Middlesex",
+          "Yorkshire"
+        ],
+        "ans": 1,
+        "explanation": "He was born in Charlton, Kent, England.\n\nहिंदी: उनका जन्म चार्लटन, केंट, इंग्लैंड में हुआ था।"
+      },
+      {
+        "q": "Which monarch honoured Walter de la Mare with the Order of Merit?",
+        "options": [
+          "Queen Victoria",
+          "King George VI",
+          "Queen Elizabeth II",
+          "King Edward VII"
+        ],
+        "ans": 2,
+        "explanation": "Queen Elizabeth II honoured him with the prestigious Order of Merit.\n\nहिंदी: महारानी एलिजाबेथ द्वितीय ने उन्हें प्रतिष्ठित 'ऑर्डर ऑफ मेरिट' से सम्मानित किया था।"
+      },
+      {
+        "q": "Walter de la Mare received the Order of Merit in which year?",
+        "options": [
+          "1951",
+          "1952",
+          "1953",
+          "1954"
+        ],
+        "ans": 2,
+        "explanation": "He received the Order of Merit in the year 1953 from Queen Elizabeth II.\n\nहिंदी: उन्हें वर्ष 1953 में महारानी एलिजाबेथ द्वितीय से 'ऑर्डर ऑफ मेरिट' प्राप्त हुआ था।"
+      },
+      {
+        "q": "Walter de la Mare is best remembered for his sensitive interest in the world of ________.",
+        "options": [
+          "War and politics",
+          "Children and the supernatural",
+          "Science and industry",
+          "Nature and farming"
+        ],
+        "ans": 1,
+        "explanation": "According to the textbook introduction, he is known for his interest in the world of children and the supernatural.\n\nहिंदी: पाठ्यपुस्तक के परिचय के अनुसार, वे बच्चों और अलौकिक (supernatural) की दुनिया में अपनी संवेदनशील रुचि के लिए जाने जाते हैं।"
+      },
+      {
+        "q": "Walter de la Mare lost his father at the age of:",
+        "options": [
+          "four",
+          "five",
+          "six",
+          "seven"
+        ],
+        "ans": 0,
+        "explanation": "He lost his father when he was only four years old, after which his family moved to London.\n\nहिंदी: उन्होंने अपने पिता को तब खो दिया था जब वे केवल चार वर्ष के थे, जिसके बाद उनका परिवार लंदन चला गया।"
+      },
+      {
+        "q": "Which of the following works by Walter de la Mare depict the world of dreams?",
+        "options": [
+          "The Soldier and Fire-Hymn",
+          "Songs of Childhood and Peacock Pie",
+          "The Listeners and The Traveller",
+          "None of these"
+        ],
+        "ans": 1,
+        "explanation": "The textbook mentions that his collections 'Songs of Childhood' and 'Peacock Pie' depict the world of dreams.\n\nहिंदी: पाठ्यपुस्तक में उल्लेख है कि उनके संग्रह 'सॉन्ग्स ऑफ चाइल्डहुड' और 'पीकॉक पाई' सपनों की दुनिया को दर्शाते हैं।"
+      },
+      {
+        "q": "After losing his father, Walter de la Mare had to relocate with his family to:",
+        "options": [
+          "London",
+          "Paris",
+          "Rome",
+          "New York"
+        ],
+        "ans": 0,
+        "explanation": "After losing his father at the age of four, his family moved to London.\n\nहिंदी: चार साल की उम्र में अपने पिता को खोने के बाद, उनके परिवार को लंदन स्थानांतरित होना पड़ा था।"
+      },
+      {
+        "q": "Even in Walter de la Mare's children's songs, there is a note of:",
+        "options": [
+          "exuberant joy",
+          "melancholy",
+          "violent anger",
+          "extreme fear"
+        ],
+        "ans": 1,
+        "explanation": "The textbook biography notes that even in his children's songs, there is a note of melancholy (sadness).\n\nहिंदी: पाठ्यपुस्तक की जीवनी में उल्लेख है कि उनके बच्चों के गीतों में भी उदासी (melancholy) का स्वर पाया जाता है।"
+      },
+      {
+        "q": "Walter de la Mare makes us aware of the ________ of modern life.",
+        "options": [
+          "inhuman conditions",
+          "beautiful events",
+          "luxurious aspects",
+          "scientific advancements"
+        ],
+        "ans": 0,
+        "explanation": "He makes us aware of the inhuman conditions of modern life.\n\nहिंदी: वे हमें आधुनिक जीवन की अमानवीय स्थितियों (inhuman conditions of modern life) के प्रति सचेत करते हैं।"
+      },
+      {
+        "q": "Walter de la Mare shows his genius by evincing a fresh interest in:",
+        "options": [
+          "old themes",
+          "new technologies",
+          "political debates",
+          "scientific research"
+        ],
+        "ans": 0,
+        "explanation": "The textbook states he shows his genius by evincing a fresh interest in old themes.\n\nहिंदी: पाठ्यपुस्तक में कहा गया है कि वे पुराने विषयों (old themes) में एक नई रुचि दिखाकर अपनी प्रतिभा प्रदर्शित करते हैं।"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Poem Comprehension & Quote Completions",
+    "mcqs": [
+      {
+        "q": "Complete the line: \"Here lies a most beautiful ________\"",
+        "options": [
+          "lady",
+          "queen",
+          "girl",
+          "child"
+        ],
+        "ans": 0,
+        "explanation": "The poem opens with: 'Here lies a most beautiful lady'.\n\nहिंदी: कविता की शुरुआत इस पंक्ति से होती है: 'Here lies a most beautiful lady' (यहाँ एक अत्यंत सुंदर महिला लेटी हुई है)।"
+      },
+      {
+        "q": "Complete the line: \"Light of step and ________ was she;\"",
+        "options": [
+          "mind",
+          "heart",
+          "soul",
+          "body"
+        ],
+        "ans": 1,
+        "explanation": "The second line is: 'Light of step and heart was she;'.\n\nहिंदी: कविता की दूसरी पंक्ति है: 'Light of step and heart was she;' (वह हल्के कदमों और खुशमिजाज दिल की थी)।"
+      },
+      {
+        "q": "Complete the line: \"I think she was the most beautiful lady / That ever was in the ________ Country.\"",
+        "options": [
+          "East",
+          "West",
+          "North",
+          "South"
+        ],
+        "ans": 1,
+        "explanation": "The poet specifies that the lady belonged to the West Country.\n\nहिंदी: कवि स्पष्ट करता है कि वह महिला वेस्ट कंट्री (West Country) की थी।"
+      },
+      {
+        "q": "Complete the line: \"But beauty ________, beauty passes,\"",
+        "options": [
+          "remains",
+          "vanishes",
+          "grows",
+          "fades"
+        ],
+        "ans": 1,
+        "explanation": "The line is: 'But beauty vanishes, beauty passes,'.\n\nहिंदी: कविता की पंक्ति है: 'But beauty vanishes, beauty passes,' (लेकिन सुंदरता गायब हो जाती है, सुंदरता बीत जाती है)।"
+      },
+      {
+        "q": "Complete the line: \"However ________—rare it be;\"",
+        "options": [
+          "common",
+          "rare",
+          "simple",
+          "bright"
+        ],
+        "ans": 1,
+        "explanation": "The line is: 'However rare—rare it be;'.\n\nहिंदी: यह पंक्ति है: 'However rare—rare it be;' (चाहे वह कितनी भी दुर्लभ-दुर्लभ क्यों न हो)।"
+      },
+      {
+        "q": "Complete the line: \"And when I ________, who will remember\"",
+        "options": [
+          "live",
+          "crumble",
+          "speak",
+          "sing"
+        ],
+        "ans": 1,
+        "explanation": "The line is: 'And when I crumble, who will remember'.\n\nहिंदी: यह पंक्ति है: 'And when I crumble, who will remember' (और जब मैं मर जाऊंगा, तो कौन याद करेगा)।"
+      },
+      {
+        "q": "Who is lying in the grave / tomb?",
+        "options": [
+          "A young child",
+          "A beautiful lady",
+          "An old king",
+          "The poet himself"
+        ],
+        "ans": 1,
+        "explanation": "The poem is written about a beautiful lady who is now dead and lying in a grave.\n\nहिंदी: यह कविता एक सुंदर महिला के बारे में लिखी गई है जो अब मृत है और कब्र में लेटी है।"
+      },
+      {
+        "q": "What does the poet say is not permanent and passes away over time?",
+        "options": [
+          "True love",
+          "Physical beauty",
+          "Knowledge",
+          "Good deeds"
+        ],
+        "ans": 1,
+        "explanation": "The poet observes that beauty vanishes and passes away, meaning physical beauty is temporary.\n\nहिंदी: कवि का मानना है कि सुंदरता गायब हो जाती है और बीत जाती है, जिसका अर्थ है कि शारीरिक सुंदरता अस्थायी है।"
+      },
+      {
+        "q": "Who will remember the lady when the poet crumbles (dies)?",
+        "options": [
+          "Everyone",
+          "Her family",
+          "Nobody",
+          "Other poets"
+        ],
+        "ans": 2,
+        "explanation": "The poet asks 'who will remember', implying that nobody will remember her once he is dead.\n\nहिंदी: कवि पूछता है 'कौन याद करेगा', जिसका अर्थ है कि उसके मरने के बाद कोई भी उसे याद नहीं रखेगा।"
+      },
+      {
+        "q": "The lady in the poem \"An Epitaph\" is in what state?",
+        "options": [
+          "Sleeping in her palace",
+          "Traveling abroad",
+          "Dead and buried in a grave",
+          "Singing a song"
+        ],
+        "ans": 2,
+        "explanation": "The term 'Here lies' and the title 'Epitaph' indicate she is dead and buried in a grave.\n\nहिंदी: 'Here lies' (यहाँ लेटी है) वाक्यांश और 'Epitaph' (कब्रलेख) शीर्षक संकेत देते हैं कि वह मर चुकी है और कब्र में दफन है।"
+      },
+      {
+        "q": "In the poem, the phrase \"light of step and heart\" refers to:",
+        "options": [
+          "a severe heart disease",
+          "a carefree and wandering nature",
+          "having heavy legs",
+          "being very fast runner"
+        ],
+        "ans": 1,
+        "explanation": "The phrase indicates that the lady was carefree, lively, and had a habit of moving around without worries.\n\nहिंदी: इस वाक्यांश का अर्थ है कि वह महिला चिंतामुक्त, जीवंत और बिना किसी बंधन के यहाँ-वहाँ घूमने की आदत रखती थी।"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Literary Analysis & Theme",
+    "mcqs": [
+      {
+        "q": "What is the central theme of the poem \"An Epitaph\"?",
+        "options": [
+          "The victory of a war",
+          "The transience of physical beauty and inevitability of death",
+          "The joy of nature in spring",
+          "A satire on government policies"
+        ],
+        "ans": 1,
+        "explanation": "The poem reflects on the short-lived nature of physical beauty and the certainty of mortality.\n\nहिंदी: यह कविता शारीरिक सुंदरता के क्षणभंगुर होने और मृत्यु की निश्चितता पर विचार करती है।"
+      },
+      {
+        "q": "The tone of the poem \"An Epitaph\" is best described as:",
+        "options": [
+          "cheerful and bright",
+          "melancholic and sad",
+          "angry and aggressive",
+          "humorous and funny"
+        ],
+        "ans": 1,
+        "explanation": "The tone is melancholic and reflective, mourning the passing of a beautiful lady.\n\nहिंदी: इस कविता का स्वर उदासीन और उदास (melancholic) है, जो एक सुंदर महिला के निधन पर शोक व्यक्त करता है।"
+      },
+      {
+        "q": "The poet expresses his grief over the death of:",
+        "options": [
+          "his father",
+          "a beautiful lady",
+          "a young child",
+          "his queen"
+        ],
+        "ans": 1,
+        "explanation": "He is grieving and remembering a beautiful lady of the West Country.\n\nहिंदी: वे वेस्ट कंट्री की एक सुंदर महिला की मृत्यु पर अपना दुख व्यक्त कर रहे हैं।"
+      },
+      {
+        "q": "What does the line \"Light of step and heart was she\" suggest about the lady's character?",
+        "options": [
+          "She was very heavy",
+          "She was active, carefree, and without worries",
+          "She had a heart disease",
+          "She was a professional dancer"
+        ],
+        "ans": 1,
+        "explanation": "It suggests she was carefree, lively, and moved around with a light, happy spirit.\n\nहिंदी: यह दर्शाता है कि वह चिंतामुक्त, जीवंत और एक खुशमिजाज भावना के साथ रहने वाली थी।"
+      },
+      {
+        "q": "According to the poet, physical beauty is:",
+        "options": [
+          "permanent",
+          "fleeting and short-lived",
+          "unimportant from birth",
+          "harmful to character"
+        ],
+        "ans": 1,
+        "explanation": "The poet notes that physical beauty is fleeting (vanishes and passes) and will not remain forever.\n\nहिंदी: कवि का मानना है कि शारीरिक सुंदरता क्षणभंगुर (fleeting) होती है और हमेशा बनी नहीं रहती।"
+      },
+      {
+        "q": "What is the structure of the poem \"An Epitaph\"?",
+        "options": [
+          "A 14-line sonnet",
+          "An 8-line short lyric",
+          "A long epic",
+          "A dramatic dialogue"
+        ],
+        "ans": 1,
+        "explanation": "The poem consists of exactly one stanza of 8 lines, making it a short lyric.\n\nहिंदी: यह कविता केवल 8 पंक्तियों के एक छंद से बनी है, जो इसे एक छोटा गीत (short lyric) बनाती है।"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Bihar Board Previous Year Questions (PYQs)",
+    "mcqs": [
+      {
+        "q": "[BSEB 2025] 'And when I crumble, who will remember' is from:",
+        "options": [
+          "The Soldier",
+          "Fire-Hymn",
+          "Song of Myself",
+          "An Epitaph"
+        ],
+        "ans": 3,
+        "explanation": "This line is the second-to-last line of 'An Epitaph' by Walter de la Mare.\n\nहिंदी: यह पंक्ति वाल्टर डी ला मारे द्वारा रचित 'An Epitaph' की अंतिम से दूसरी पंक्ति है।"
+      },
+      {
+        "q": "[BSEB 2024] Walter de la Mare received the 'Order of Merit' with Queen Elizabeth II in:",
+        "options": [
+          "1951",
+          "1952",
+          "1953",
+          "1954"
+        ],
+        "ans": 2,
+        "explanation": "He was honored with the Order of Merit in the year 1953.\n\nहिंदी: उन्हें वर्ष 1953 में 'ऑर्डर ऑफ मेरिट' से सम्मानित किया गया था।"
+      },
+      {
+        "q": "[BSEB 2024] 'Light of step and heart was she' is from:",
+        "options": [
+          "Fire-Hymn",
+          "Snake",
+          "An Epitaph",
+          "The Soldier"
+        ],
+        "ans": 2,
+        "explanation": "This is the second line of the poem 'An Epitaph'.\n\nहिंदी: यह 'An Epitaph' कविता की दूसरी पंक्ति है।"
+      },
+      {
+        "q": "[BSEB 2023] The lady mentioned in the poem 'An Epitaph' belonged to the:",
+        "options": [
+          "North Country",
+          "East Country",
+          "West Country",
+          "South Country"
+        ],
+        "ans": 2,
+        "explanation": "The poet says she belonged to the 'West Country'.\n\nहिंदी: कवि का कहना है कि महिला 'वेस्ट कंट्री' (West Country) की थी।"
+      },
+      {
+        "q": "[BSEB 2022] Walter de la Mare is remembered as a:",
+        "options": [
+          "War poet",
+          "Children's poet",
+          "Romantic poet",
+          "Nature poet"
+        ],
+        "ans": 1,
+        "explanation": "He is highly celebrated as a Children's poet in English literature.\n\nहिंदी: अंग्रेजी साहित्य में उन्हें 'बच्चों के कवि' (Children's poet) के रूप में काफी याद किया जाता है।"
+      },
+      {
+        "q": "[BSEB 2022] The term 'crumble' used in 'An Epitaph' means to:",
+        "options": [
+          "live",
+          "die",
+          "suffer",
+          "break"
+        ],
+        "ans": 1,
+        "explanation": "In 'An Epitaph', 'crumble' represents death (to die).\n\nहिंदी: 'An Epitaph' में 'crumble' का अर्थ मरना (to die) होता है।"
+      },
+      {
+        "q": "[BSEB 2021] 'An Epitaph' is written by:",
+        "options": [
+          "Rupert Brooke",
+          "Walter de la Mare",
+          "John Keats",
+          "T.S. Eliot"
+        ],
+        "ans": 1,
+        "explanation": "The poem was written by Walter de la Mare.\n\nहिंदी: यह कविता वाल्टर डी ला मारे द्वारा लिखी गई थी।"
+      },
+      {
+        "q": "[BSEB 2021] 'An Epitaph' deals with a beautiful:",
+        "options": [
+          "girl",
+          "lady",
+          "baby",
+          "queen"
+        ],
+        "ans": 1,
+        "explanation": "The poem revolves around the memory of a beautiful lady.\n\nहिंदी: यह कविता एक सुंदर महिला (lady) की स्मृति के इर्द-गिर्द घूमती है।"
+      },
+      {
+        "q": "[BSEB 2020] Walter de la Mare makes us aware of the:",
+        "options": [
+          "inhuman conditions of modern life",
+          "poverty in rural areas",
+          "dreams of children",
+          "glory of war"
+        ],
+        "ans": 0,
+        "explanation": "As stated in his biographical introduction, he makes readers aware of the inhuman conditions of modern life.\n\nहिंदी: जैसा कि उनके जीवनी परिचय में उल्लेख किया गया है, वे पाठकों को आधुनिक जीवन की अमानवीय स्थितियों (inhuman conditions of modern life) के प्रति सचेत करते हैं।"
+      },
+      {
+        "q": "[BSEB 2019] 'Beauty vanishes, beauty passes' is taken from:",
+        "options": [
+          "The Soldier",
+          "Fire-Hymn",
+          "Ode to Autumn",
+          "An Epitaph"
+        ],
+        "ans": 3,
+        "explanation": "This line is from Chapter 5, 'An Epitaph' by Walter de la Mare.\n\nहिंदी: यह पंक्ति वाल्टर डी ला मारे की कविता 'An Epitaph' से ली गई है।"
+      },
+      {
+        "q": "[BSEB 2018] Walter de la Mare was born in the year:",
+        "options": [
+          "1873",
+          "1887",
+          "1915",
+          "1856"
+        ],
+        "ans": 0,
+        "explanation": "Walter de la Mare was born in 1873 in Kent, England.\n\nहिंदी: वाल्टर डी ला मारे का जन्म 1873 में केंट, इंग्लैंड में हुआ था।"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Section Separator",
+    "isSeparator": true,
+    "heading": "You have completed all questions from the Textbook introduction, Objective Book, and PYQ.",
+    "subheading": "The next section contains gap-filler questions extracted directly from the details of the textbook."
+  },
+  {
+    "id": 7,
+    "title": "Remaining Book Details (Gap-Fillers)",
+    "mcqs": [
+      {
+        "q": "In the line \"Light of step and heart was she\", who does the word \"she\" refer to?",
+        "options": [
+          "The poet's mother",
+          "The beautiful lady now lying dead",
+          "A character in a dream",
+          "Queen Elizabeth II"
+        ],
+        "ans": 1,
+        "explanation": "The word 'she' refers directly to the beautiful lady who is now lying in the grave.\n\nहिंदी: 'she' शब्द सीधे उस सुंदर महिला को संदर्भित करता है जो अब कब्र में लेटी हुई है।"
+      },
+      {
+        "q": "According to the poet, even if beauty is rare, it still:",
+        "options": [
+          "lasts forever",
+          "vanishes and passes away",
+          "becomes gold",
+          "cures diseases"
+        ],
+        "ans": 1,
+        "explanation": "The poet says 'However rare—rare it be; / But beauty vanishes, beauty passes'.\n\nहिंदी: कवि का कहना है कि सुंदरता चाहे कितनी भी दुर्लभ क्यों न हो, वह गायब हो जाती है और बीत जाती है।"
+      },
+      {
+        "q": "What does the poet worry about regarding the lady in the final lines?",
+        "options": [
+          "That her grave will be destroyed",
+          "That nobody will remember her after his death",
+          "That she did not love him",
+          "That she died young"
+        ],
+        "ans": 1,
+        "explanation": "The poet worries: 'And when I crumble, who will remember / This lady...'.\n\nहिंदी: कवि चिंतित है कि उसके मरने के बाद उस महिला को कोई याद करने वाला नहीं रहेगा।"
+      },
+      {
+        "q": "What does the phrase \"Here lies\" in the poem indicate?",
+        "options": [
+          "The lady is resting",
+          "The lady is sleeping",
+          "The lady is dead and buried",
+          "The lady is reading"
+        ],
+        "ans": 2,
+        "explanation": "The phrase 'Here lies' is commonly used on gravestones to indicate that the dead person is buried there.\n\nहिंदी: 'Here lies' (यहाँ लेटी है) वाक्यांश का उपयोग आमतौर पर कब्र के पत्थरों पर यह दर्शाने के लिए किया जाता है कि मृत व्यक्ति वहाँ दफन है।"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Comprehension Statements & True/False Analysis",
+    "mcqs": [
+      {
+        "q": "Is the poet expressing feelings of romantic joy and celebration in the poem?",
+        "options": [
+          "Yes, he is celebrating beauty",
+          "No, he is expressing sadness and melancholy over death",
+          "Yes, he is celebrating a wedding",
+          "No, he is expressing anger at the government"
+        ],
+        "ans": 1,
+        "explanation": "The poem is melancholic, dealing with the transience of beauty and the grief of death.\n\nहिंदी: यह कविता उदास कर देने वाली है, जो सौंदर्य की क्षणभंगुरता और मृत्यु के दुख से संबंधित है।"
+      },
+      {
+        "q": "Does the poet believe that physical beauty lasts forever?",
+        "options": [
+          "Yes, physical beauty is eternal",
+          "No, he explicitly writes that beauty vanishes and passes away",
+          "Yes, beauty is permanent if recorded in poems",
+          "No, he believes only ugly things vanish"
+        ],
+        "ans": 1,
+        "explanation": "The poet states 'beauty vanishes, beauty passes', showing he believes physical beauty is fleeting.\n\nहिंदी: कवि का स्पष्ट कथन है कि 'सुंदरता गायब हो जाती है, सुंदरता बीत जाती है', जो दर्शाता है कि वह शारीरिक सौंदर्य को क्षणभंगुर मानते हैं।"
+      },
+      {
+        "q": "Does the poet think that after his death, someone else will remember the lady?",
+        "options": [
+          "Yes, everyone will remember her",
+          "No, he asks who will remember her, indicating that nobody will",
+          "Yes, her family will keep her memory",
+          "No, he thinks she will be remembered by the government"
+        ],
+        "ans": 1,
+        "explanation": "The question 'who will remember' implies that she will be completely forgotten once the poet dies.\n\nहिंदी: 'कौन याद करेगा' प्रश्न यह दर्शाता है कि कवि की मृत्यु के बाद उसे पूरी तरह से भुला दिया जाएगा।"
+      },
+      {
+        "q": "Was Walter de la Mare awarded the Order of Merit by King George VI?",
+        "options": [
+          "Yes, he was awarded by King George VI",
+          "No, he was awarded by Queen Elizabeth II in 1953",
+          "No, he was awarded by Queen Victoria",
+          "No, he never received the Order of Merit"
+        ],
+        "ans": 1,
+        "explanation": "Queen Elizabeth II awarded him the Order of Merit in 1953.\n\nहिंदी: महारानी एलिजाबेथ द्वितीय ने 1953 में उन्हें 'ऑर्डर ऑफ मेरिट' प्रदान किया था।"
+      }
+    ]
+  }
+]
